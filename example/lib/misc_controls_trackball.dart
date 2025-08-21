@@ -263,7 +263,7 @@ class _MyAppState extends State<MiscControlsTrackball> {
 
   @override
   void dispose() {
-    print(" dispose ............. ");
+    // print(" dispose ............. ");
 
     disposed = true;
     three3dRender.dispose();

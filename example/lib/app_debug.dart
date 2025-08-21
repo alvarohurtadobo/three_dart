@@ -34,7 +34,7 @@ class AppDebugState extends State<AppDebug> {
   }
 
   clickRender() {
-    print(" click render.... ");
+    // print(" click render.... ");
 
     var parameterPositions = [
       0.041669998317956924,

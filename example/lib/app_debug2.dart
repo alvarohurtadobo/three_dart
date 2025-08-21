@@ -29,8 +29,8 @@ class AppDebug2State extends State<AppDebug2> {
     ui.platformViewRegistry.registerViewFactory(divId, (int viewId) {
       element = CanvasElement(width: 300, height: 300)..id = 'canvas-id';
 
-      print(" set element ");
-      print(" set gl ");
+      // print(" set element ");
+      // print(" set gl ");
 
       gl = element!.getContext("webgl2", {"alpha": true, "antialias": true});
       return element!;
